@@ -1,0 +1,67 @@
+{
+  "project": {
+    "title": "The River That Changed the Town",
+    "language": "en",
+    "duration_target_seconds": 240,
+    "delivery": { "width": 1920, "height": 1080, "fps": 25, "format": "mp4" }
+  },
+  "style": {
+    "tone": "observational and investigative",
+    "visual_direction": "naturalistic, restrained contrast, archival material retains original character",
+    "palette": "neutral earth tones with a muted blue accent for sourced graphics",
+    "motion": "motivated camera movement; restrained digital push-ins",
+    "music_policy": "licensed music only; dialogue and location sound take priority"
+  },
+  "sources": [
+    {
+      "id": "interview_01",
+      "filename": "interview_01.mov",
+      "type": "video",
+      "duration_seconds": 812.4,
+      "provenance": "provided by user",
+      "rights_status": "user-provided; permission to use not independently verified",
+      "notes": "Interviewee identity and lower-third spelling require user confirmation"
+    },
+    {
+      "id": "river_broll_01",
+      "filename": "river_broll_01.mp4",
+      "type": "video",
+      "duration_seconds": 36.2,
+      "provenance": "provided by user",
+      "rights_status": "user-provided; permission to use not independently verified",
+      "notes": "Confirm filming location before using as a geographic establishing shot"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_01",
+      "text": "The town's main bridge was opened in 1984.",
+      "status": "requires_verification",
+      "source_reference": null,
+      "film_usage": "Do not place in narration or on-screen text until verified."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "order": 1,
+      "purpose": "Establish the river and introduce the central question without asserting an unverified cause.",
+      "story_beat": "opening",
+      "source_segments": [
+        { "source_id": "river_broll_01", "in": 2.0, "out": 8.5, "rationale": "Wide establishing view; confirm location first." }
+      ],
+      "audio_segments": [
+        { "source_id": "river_broll_01", "in": 2.0, "out": 8.5, "role": "location_ambience", "gain_db": 0, "fade_in": 0.5, "fade_out": 0.8 }
+      ],
+      "graphics": [
+        { "type": "title", "content": "THE RIVER AND THE TOWN", "disclosure": null, "claim_reference": null }
+      ],
+      "captions": [],
+      "transition_in": { "type": "cut", "rationale": "Opening image" },
+      "transition_out": { "type": "cut", "rationale": "Move into interview-led context" },
+      "estimated_duration": 6.5,
+      "uncertainties": ["Confirm that the footage depicts the town's river."],
+      "review_flags": ["location_verification"]
+    }
+  ]
+}
